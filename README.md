@@ -80,7 +80,9 @@ npm run test:mobile
 
 ## 📁 Estrutura do Projeto
 
-```text
+```text├── .github/
+│   └── workflows/
+│       └── ci.yml               # Pipeline de Integração Contínua (GitHub Actions)
 ├── cypress/
 │   ├── downloads/               # Arquivos baixados durante a execução dos testes
 │   ├── e2e/                     # Arquivos de especificação de testes
