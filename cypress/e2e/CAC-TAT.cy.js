@@ -136,4 +136,10 @@ describe('Central de Atendimento ao Cliente TAT', () => {                       
   
     cy.contains('h1','CAC TAT - Política de Privacidade').should('be.visible') //verifica se o texto 'CAC TAT - Política de Privacidade' está visível na página de política de privacidade  
   })
+    it.only('19 - encontre o gato escondido', () => {
+    cy.get('#cat')
+      .invoke('show') //invoke = invoca o método show() do jQuery para exibir o elemento escondido
+      .should('be.visible') //verifica se o gato está visível
+
+  })
 })
